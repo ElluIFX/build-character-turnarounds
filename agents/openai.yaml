@@ -1,0 +1,13 @@
+interface:
+  display_name: "角色考据与多视图设定"
+  short_description: "核对角色参考与造型，解析空间结构，生成一致的多视图和局部细节图"
+  default_prompt: "使用 $build-character-turnarounds 根据参考图生成角色多视图，沿用已选结构并标明推演区域"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+policy:
+  products:
+    - "chatgpt"
+    - "codex"
+    - "api"
+    - "atlas"
+  allow_implicit_invocation: true
